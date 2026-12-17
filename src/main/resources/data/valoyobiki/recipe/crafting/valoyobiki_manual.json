@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "III",
+    "SIS",
+    "R R"
+  ],
+  "key": {
+    "I": { "tag": "c:ingots/iron" },
+    "S": { "tag": "c:slime_balls" },
+    "R": { "tag": "c:dyes/red" }
+  },
+  "result": {
+    "id": "valoyobiki:valoyobiki",
+    "count": 1
+  }
+}

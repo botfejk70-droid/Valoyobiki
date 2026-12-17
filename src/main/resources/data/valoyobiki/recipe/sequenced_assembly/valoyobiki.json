@@ -1,0 +1,91 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:iron_sheet"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "chance": 120.0,
+      "id": "valoyobiki:valoyobiki"
+    },
+    {
+      "chance": 8.0,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 5.0,
+      "id": "minecraft:slime_ball"
+    },
+    {
+      "chance": 5.0,
+      "id": "minecraft:red_dye"
+    },
+    {
+      "id": "create:iron_sheet"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" },
+        { "item": "create:iron_sheet" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" },
+        { "tag": "c:slime_balls" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" },
+        { "tag": "c:dyes/red" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" },
+        { "tag": "c:nuggets/iron" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        { "item": "valoyobiki:incomplete_valoyobiki" }
+      ],
+      "results": [
+        { "id": "valoyobiki:incomplete_valoyobiki" }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "valoyobiki:incomplete_valoyobiki"
+  }
+}

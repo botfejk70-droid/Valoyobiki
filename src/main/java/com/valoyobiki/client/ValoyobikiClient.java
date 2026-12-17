@@ -45,7 +45,7 @@ public class ValoyobikiClient {
             public BlockEntityWithoutLevelRenderer getCustomRenderer() {
                 if (renderer == null) {
                     Minecraft mc = Minecraft.getInstance();
-                    renderer = new ValoyobikiRenderer(mc.getBlockEntityRenderDispatcher(), mc.getEntityModelSet());
+                    renderer = new ValoyobikiRenderer(mc.getBlockEntityRenderDispatcher(), mc.getEntityModels());
                 }
                 return renderer;
             }
